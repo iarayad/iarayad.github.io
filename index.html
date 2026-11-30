@@ -115,6 +115,40 @@ ul.task-list li input[type="checkbox"] {
     }
   });
 </script>
+<!-- Structured data for search engines: identifies the home page as Isidora Araya Day's
+     personal site and links the profiles that describe the same person. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://isidora.araya.day/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Isidora Araya Day",
+    "alternateName": "Isidora Araya",
+    "givenName": "Isidora",
+    "familyName": "Araya Day",
+    "url": "https://isidora.araya.day/",
+    "image": "https://isidora.araya.day/contents/images/profile.jpg",
+    "jobTitle": "Postdoctoral researcher in theoretical condensed matter physics",
+    "worksFor": {
+      "@type": "ResearchOrganization",
+      "name": "Donostia International Physics Center (DIPC)",
+      "url": "https://dipc.ehu.eus/"
+    },
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "Delft University of Technology"},
+      {"@type": "CollegeOrUniversity", "name": "University of Chile"}
+    ],
+    "knowsAbout": ["Mesoscopic superconductivity", "Topology", "Quantum transport", "Condensed matter physics"],
+    "sameAs": [
+      "https://github.com/iarayad",
+      "https://scholar.google.com/citations?user=xmd5QkcAAAAJ",
+      "https://orcid.org/0000-0002-2948-4198"
+    ]
+  }
+}
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -157,6 +191,7 @@ window.Quarto = {
 <meta name="twitter:description" content="Theoretical condensed matter physicist working on mesoscopic superconductivity, topology, and quantum transport.">
 <meta name="twitter:image" content="https://isidora.araya.day/contents/images/profile.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://isidora.araya.day/">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
