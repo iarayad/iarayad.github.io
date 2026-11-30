@@ -8,6 +8,11 @@ twitter-card:
 metadata-files:
   - contents/data/home.yml
 image: contents/images/profile.jpg
+format:
+  html:
+    include-in-header:
+      - contents/_view-transition.html
+      - contents/_person-jsonld.html
 about:
   template: solana
   id: intro

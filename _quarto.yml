@@ -47,6 +47,7 @@ format:
       - theme.scss
     page-layout: full
     css: styles.css
+    canonical-url: true
     include-in-header: contents/_view-transition.html
     include-after-body: contents/_page-flow.html
     # toc: true
