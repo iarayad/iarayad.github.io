@@ -5,6 +5,8 @@ project:
     - "*.qmd"
     - "contents/**/*.qmd"
   resources:
+    - contents/slides/porto-11-12-2026/slides.html
+    - contents/slides/porto-11-12-2026/slides.pdf
     - contents/slides/crc183-21-11-2026/slides.html
     - contents/slides/basel-tutorial-03-11-2026/slides.html
     - contents/slides/basel-02-11-2026/slides.html
